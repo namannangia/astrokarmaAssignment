@@ -1,0 +1,46 @@
+{
+  "name": "astrokarma-assignment",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "android": "react-native run-android",
+    "start": "react-native start",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint . --max-warnings=0",
+    "format": "prettier --write \"src/**/*.{ts,tsx}\" App.tsx",
+    "validate": "npm run typecheck && npm run lint",
+    "build:apk": "cd android && ./gradlew assembleRelease"
+  },
+  "dependencies": {
+    "react": "19.3.0",
+    "react-native": "0.89.0",
+    "react-native-safe-area-context": "^5.5.2",
+    "react-native-webrtc": "^155.0.2"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@babel/preset-env": "^7.25.3",
+    "@babel/runtime": "^7.25.0",
+    "@react-native-community/cli": "21.1.2",
+    "@react-native/babel-preset": "0.89.0",
+    "@react-native/community-cli-plugin": "0.89.0",
+    "@react-native/eslint-config": "0.89.0",
+    "@react-native/metro-config": "0.89.0",
+    "@react-native/typescript-config": "0.89.0",
+    "@types/react": "^19.2.0",
+    "eslint": "^8.19.0",
+    "prettier": "2.8.8",
+    "typescript": "^6.0.3"
+  },
+  "engines": {
+    "node": ">= 22.11.0"
+  },
+  "codegenConfig": {
+    "name": "LocalP2PCallSpecs",
+    "type": "modules",
+    "jsSrcsDir": "src/native/specs",
+    "android": {
+      "javaPackageName": "com.localp2pcall.specs"
+    }
+  }
+}
